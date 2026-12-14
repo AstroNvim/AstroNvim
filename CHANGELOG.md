@@ -1,5 +1,18 @@
 # Changelog
 
+## [7.1.0](https://github.com/AstroNvim/AstroNvim/compare/v7.0.0...v7.1.0) (2026-12-14)
+
+
+### Features
+
+* **mappings:** add Escape in normal mode to clear multicursors ([6cc79da](https://github.com/AstroNvim/AstroNvim/commit/6cc79daed723ab6a26aef61d7809a2ab48363149))
+
+
+### Bug Fixes
+
+* **ci:** test stable Neovim 0.13 ([e36651a](https://github.com/AstroNvim/AstroNvim/commit/e36651ae2dd3c06e7272b27022c6b51cd6438e8c))
+* **ci:** use Neovim 0.13 visual tests ([fd63165](https://github.com/AstroNvim/AstroNvim/commit/fd631653c926e9b318ef10d5ad2d71fdb3a7fd4e))
+
 ## [7.0.0](https://github.com/AstroNvim/AstroNvim/compare/v6.1.1...v7.0.0) (2026-11-25)
 
 
