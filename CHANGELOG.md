@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.1.1](https://github.com/AstroNvim/AstroNvim/compare/v7.1.0...v7.1.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **autocmds:** fix issue where `vim.bo.autoread` could be `nil` ([dd60df3](https://github.com/AstroNvim/AstroNvim/commit/dd60df30d223036f9a83c59795f1dec80697b804))
+
 ## [7.1.0](https://github.com/AstroNvim/AstroNvim/compare/v7.0.0...v7.1.0) (2026-12-14)
 
 
