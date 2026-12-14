@@ -47,6 +47,13 @@ return {
         function() vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace "nvim.multicursor", 0, -1) end,
         desc = "Clear Multicursors",
       }
+      maps.n["<Esc>"] = {
+        function()
+          vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace "nvim.multicursor", 0, -1)
+          return "<Esc>"
+        end,
+        desc = "Escape and clear multicursors",
+      }
     end
 
     maps.n["gco"] = { "o<esc>Vcx<esc><cmd>normal gcc<cr>fxa<bs>", desc = "Add Comment Below" }
