@@ -106,15 +106,18 @@ return {
       },
       checktime = {
         {
+          -- TODO: remove when dropping support for Neovim 0.12
           event = { "FocusGained", "TermClose", "TermLeave" },
           desc = "Check if buffers changed on editor focus",
           callback = function()
-            if vim.bo.autoread == true or vim.bo.buftype == "nofile" then return end
+            local prev_autoread = vim.bo.autoread
+            local autoread = prev_autoread
+            if autoread == nil then autoread = vim.go.autoread end
+            if autoread or vim.bo.buftype == "nofile" then return end
             -- Neovim 0.12's checktime only reloads clean buffers when autoread is enabled.
-            local autoread = vim.bo.autoread == true
             vim.bo.autoread = true
             vim.cmd "checktime"
-            vim.bo.autoread = autoread
+            vim.bo.autoread = prev_autoread
           end,
         },
       },
