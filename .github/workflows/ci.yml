@@ -40,8 +40,7 @@ jobs:
       test_repository: AstroNvim/AstroNvim-e2e
       test_ref: main
       minimum_neovim: "0.12.0"
-      visual_neovim: "0.12.4"
-      compatibility_neovim: "0.13.0"
+      visual_neovim: "0.13.0"
       nightly_neovim: "nightly"
       timeout_minutes: 30
 
