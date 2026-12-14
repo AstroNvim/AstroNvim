@@ -109,12 +109,17 @@ return {
           event = { "FocusGained", "TermClose", "TermLeave" },
           desc = "Check if buffers changed on editor focus",
           callback = function()
-            if vim.bo.autoread == true or vim.bo.buftype == "nofile" then return end
+            if vim.o.autoread or vim.bo.buftype == "nofile" then return end
             -- Neovim 0.12's checktime only reloads clean buffers when autoread is enabled.
-            local autoread = vim.bo.autoread == true
+            local local_autoread = vim.bo.autoread
             vim.bo.autoread = true
             vim.cmd "checktime"
-            vim.bo.autoread = autoread
+            -- an unset local value must be cleared rather than pinned to false, or the buffer never autoreads again
+            if local_autoread == false then
+              vim.bo.autoread = false
+            else
+              vim.cmd "set autoread<"
+            end
           end,
         },
       },
