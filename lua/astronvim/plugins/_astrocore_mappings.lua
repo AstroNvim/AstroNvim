@@ -53,6 +53,7 @@ return {
           return "<Esc>"
         end,
         desc = "Escape and clear multicursors",
+        expr = true,
       }
     end
 
