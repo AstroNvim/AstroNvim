@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.1.2](https://github.com/AstroNvim/AstroNvim/compare/v7.1.1...v7.1.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* **mappings:** set `expr` for escape mapping ([812c7d1](https://github.com/AstroNvim/AstroNvim/commit/812c7d1fb6e0cf745fc4278fb9193d8ffc1ffd15))
+
 ## [7.1.1](https://github.com/AstroNvim/AstroNvim/compare/v7.1.0...v7.1.1) (2026-12-14)
 
 
