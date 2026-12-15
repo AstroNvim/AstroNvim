@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.1.3](https://github.com/AstroNvim/AstroNvim/compare/v7.1.2...v7.1.3) (2026-12-15)
+
+
+### Performance Improvements
+
+* **autocmds:** improve performance of our automatic hlsearch function ([d39a68e](https://github.com/AstroNvim/AstroNvim/commit/d39a68ecb96e5828c8072484177a5a14c0846eb7))
+
 ## [7.1.2](https://github.com/AstroNvim/AstroNvim/compare/v7.1.1...v7.1.2) (2026-12-15)
 
 
