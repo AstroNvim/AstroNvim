@@ -270,26 +270,35 @@ return {
     },
     on_keys = {
       auto_hlsearch = {
-        function(char)
-          if mid_mapping then return end
-          local new_hlsearch
+        function(char, typed)
+          -- typed is empty for keys produced by a mapping.
+          if not typed or typed == "" or vim.v.hlsearch == 0 or not vim.o.hlsearch then return end
+
+          local keep_hlsearch
           local mode = vim.api.nvim_get_mode().mode:sub(1, 1)
+
           if mode == "n" then -- enable highlight search when actively searching in normal mode
-            new_hlsearch = vim.tbl_contains({ "<CR>", "n", "N", "*", "#", "?", "/" }, vim.fn.keytrans(char))
+            local key = vim.fn.keytrans(char)
+            keep_hlsearch = (
+              key == "<CR>"
+              or key == "n"
+              or key == "N"
+              or key == "*"
+              or key == "#"
+              or key == "?"
+              or key == "/"
+            )
           elseif mode == "r" then -- always enable highlight search in replace mode
-            new_hlsearch = true
-          -- enable highlight search when searching in command mode
+            keep_hlsearch = true
+            -- enable highlight search when searching in command mode
           elseif mode == "c" and vim.fn.keytrans(char) == "<CR>" then
             local cmd = vim.fn.getcmdline()
-            if (cmd:match "^s" or cmd:match "^%%s" or cmd:match "^'<,'>s") and vim.o.incsearch then
-              new_hlsearch = true
-            end
+            keep_hlsearch = vim.o.incsearch and (cmd:match "^s" or cmd:match "^%%s" or cmd:match "^'<,'>s")
           else
             return
           end
-          if vim.o.hlsearch ~= new_hlsearch then vim.o.hlsearch = new_hlsearch end
-          mid_mapping = true
-          vim.schedule(function() mid_mapping = false end)
+
+          if not keep_hlsearch then vim.v.hlsearch = 0 end
         end,
       },
     },
