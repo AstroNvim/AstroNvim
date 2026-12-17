@@ -23,7 +23,7 @@ return {
   { "mfussenegger/nvim-dap", commit = "844fb68fb8716fb85e68e133668f4f195ac7aa5f", optional = true },
   { "neovim/nvim-lspconfig", version = "^2", optional = true },
   { "nvim-lua/plenary.nvim", commit = "74b06c6c75e4eeb3108ec01852001636d85a932b", optional = true },
-  { "nvim-mini/mini.icons", version = "^0.18", optional = true },
+  { "nvim-mini/mini.icons", version = "^0.19", optional = true },
   { "nvim-neo-tree/neo-tree.nvim", version = "^3", optional = true },
   { "nvim-neotest/nvim-nio", version = "^1", optional = true },
   { "nvim-treesitter/nvim-treesitter", commit = "194492ac65136f5ad94e1815624cc8c2c59851c1", optional = true },
