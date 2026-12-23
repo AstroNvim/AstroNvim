@@ -26,8 +26,8 @@ return {
   { "nvim-mini/mini.icons", version = "^0.19", optional = true },
   { "nvim-neo-tree/neo-tree.nvim", version = "^3", optional = true },
   { "nvim-neotest/nvim-nio", version = "^1", optional = true },
-  { "nvim-treesitter/nvim-treesitter", commit = "194492ac65136f5ad94e1815624cc8c2c59851c1", optional = true },
-  { "nvim-treesitter/nvim-treesitter-textobjects", commit = "5c7b0263797dfd1bd6202f2b219f3b53a80b2187", optional = true },
+  { "nvim-treesitter/nvim-treesitter", commit = "0ea9b65612c28ea189430686c57c37df9b0b9551", optional = true },
+  { "nvim-treesitter/nvim-treesitter-textobjects", commit = "34c0fd669f59b4e4f3d5d0e35989007cce9d7a4c", optional = true },
   { "nvimtools/none-ls.nvim", commit = "838f6f9df491bf0d3e5afc91866a052ed5d6e680", optional = true },
   { "rafamadriz/friendly-snippets", commit = "7a1c9f7897a4eb078b157a04c7af81e5869215b1", optional = true },
   { "rcarriga/cmp-dap", commit = "ea92773e84c0ad3288c3bc5e452ac91559669087", optional = true },
@@ -39,6 +39,6 @@ return {
   { "smart-splits-nvim/smart-splits.nvim", version = "^3", optional = true },
   { "stevearc/aerial.nvim", version = "^4", optional = true },
   { "stevearc/resession.nvim", version = "^1", optional = true },
-  { "windwp/nvim-autopairs", commit = "3172f40c16563db871a58f20d205c710ad782311", optional = true },
+  { "windwp/nvim-autopairs", commit = "f44225babc62e66ab77e4a9ab3af5223cbe518e4", optional = true },
   { "windwp/nvim-ts-autotag", commit = "dbecc3dacf47cfb6a68c444fc2243034986a61ee", optional = true },
 }
